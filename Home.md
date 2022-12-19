@@ -45,9 +45,9 @@ Refiere a hacer funcional e implementar los calculos de la tarea 3) al sistema i
 
 ### Requisitos de aprovación
 Para este trabajo debimos cumplir con las siguientes consignas:
-  [x] Indicar conformación e integrantes del grupo.
-  [x] Detallar a que va a estar orientado el sitio que realicen y el nombre que le van a poner.
-  [] Presentar un informe donde se reflejen los puntos anteriores, junto con la distribución de tareas para cada integrante del grupo.
-  [x] Realizar una maquetación en borrador del sitio a desarrollar.
-  [x] La página debe contener las herramientas trabajadas a lo largo de las clases (listas, tablas, enlaces, imágenes, formularios, etc.).
-  [x] Se deberá presentar un avance del desarrollo del sitio en una fecha que coordinaremos con cada grupo.
+- [x] Indicar conformación e integrantes del grupo.
+- [x] Detallar a que va a estar orientado el sitio que realicen y el nombre que le van a poner.
+- [x] Presentar un informe donde se reflejen los puntos anteriores, junto con la distribución de tareas para cada integrante del grupo.
+- [x] Realizar una maquetación en borrador del sitio a desarrollar.
+- [x] La página debe contener las herramientas trabajadas a lo largo de las clases (listas, tablas, enlaces, imágenes, formularios, etc.).
+- [x] Se deberá presentar un avance del desarrollo del sitio en una fecha que coordinaremos con cada grupo. El avance era una *maqueta*, un modelo de las páginas de cómo se verían las páginas y cómo funcionaría. La presentación final era todo funcional. 

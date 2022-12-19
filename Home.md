@@ -25,7 +25,7 @@ Cada página del proyecto (`/Liquidar`, `/Aguinaldo`, etc.) esta estructurado co
 
 <center>![parte](https://i.imgur.com/mgmwAOI.png)</center>
 
-## Tareas (task-developer)
+## Tareas
 ### 1. **Determinar los contenidos de las páginas y diseñar como figurará.**
 Aquí el desarrollador se encargará de realizar una lista de contenidos para las diferentes páginas que tengrán en común y desarrollar un boceto o ilustración de cómo figurará.
 Deberá tener en cuenta:
@@ -42,3 +42,12 @@ Adaptar el diseño planteado de la [Tarea 1](https://github.com/Jeremias0901/Liq
 
 ### 4. **Implementar el sistema de cálculo de los diferentes servicios**
 Refiere a hacer funcional e implementar los calculos de la tarea 3) al sistema informatico.
+
+### Requisitos de aprovación
+Para este trabajo debimos cumplir con las siguientes consignas:
+  [x] Indicar conformación e integrantes del grupo.
+  [x] Detallar a que va a estar orientado el sitio que realicen y el nombre que le van a poner.
+  [] Presentar un informe donde se reflejen los puntos anteriores, junto con la distribución de tareas para cada integrante del grupo.
+  [x] Realizar una maquetación en borrador del sitio a desarrollar.
+  [x] La página debe contener las herramientas trabajadas a lo largo de las clases (listas, tablas, enlaces, imágenes, formularios, etc.).
+  [x] Se deberá presentar un avance del desarrollo del sitio en una fecha que coordinaremos con cada grupo.

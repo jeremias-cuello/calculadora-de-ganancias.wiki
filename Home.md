@@ -43,7 +43,7 @@ Adaptar el diseño planteado de la [Tarea 1](https://github.com/Jeremias0901/Liq
 ### 4. **Implementar el sistema de cálculo de los diferentes servicios**
 Refiere a hacer funcional e implementar los calculos de la tarea 3) al sistema informatico.
 
-### Requisitos de aprovación
+### Requisitos de aprobación
 Para este trabajo debimos cumplir con las siguientes consignas:
 - [x] Indicar conformación e integrantes del grupo.
 - [x] Detallar a que va a estar orientado el sitio que realicen y el nombre que le van a poner.

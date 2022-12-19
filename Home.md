@@ -37,8 +37,8 @@ Deberá tener en cuenta:
 ### 2. **Determinar datos de entrada, cálculos e información de todas las páginas que brindara para satisfacer el servicio de cáculo**
 Aquí el desarrollador deberá tener en cuenta qué datos se necesitan y como cálcularlos para dar el resultado de los calculos para los servicios de cálculo. 
 
-### 3. **Implementar el diseño de la Tarea 1**
+### 3. **Implementar el diseño de la [Tarea 1](https://github.com/Jeremias0901/Liquidador-de-Sueldos/wiki#1-determinar-los-contenidos-de-las-p%C3%A1ginas-y-dise%C3%B1ar-como-figurar%C3%A1)**
 Adaptar el diseño planteado de la tarea 1) a un sistema viable para el desarrollo del sistema informatico
 
-## 4. **Implementar el sistema de cálculo de los diferentes servicios**
+### 4. **Implementar el sistema de cálculo de los diferentes servicios**
 Refiere a hacer funcional e implementar los calculos de la tarea 3) al sistema informatico.

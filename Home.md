@@ -23,24 +23,6 @@ El proyecto esta desarrollado por las diferentes tecnologías
 Cada servicio de cálculo tiene su carpeta. Por ejemplo para el cálculo del Aguinaldo, de la liquidación de sueldo, etc.
 Cada página del proyecto (`/Liquidar`, `/Aguinaldo`, etc.) esta estructurado con la siguiente estructura de archivos:
 
-## Tareas
-### 1. **Determinar los contenidos de las páginas y diseñar como figurará.**
-Aquí el desarrollador se encargará de realizar una lista de contenidos para las diferentes páginas que tengrán en común y desarrollar un boceto o ilustración de cómo figurará.
-Deberá tener en cuenta:
- - Disposición de etiquetas semanticas.
-  - Acordar un diseño HTML con un diseño en mente en CSS, que coincidan.
-  - Imagenes generales
-  - Lograr que la página no se vea vacía, es decir con poco contenido, innovar con adiciones.
-
-### 2. **Determinar datos de entrada, cálculos e información de todas las páginas que brindara para satisfacer el servicio de cáculo**
-Aquí el desarrollador deberá tener en cuenta qué datos se necesitan y como cálcularlos para dar el resultado de los calculos para los servicios de cálculo.
-
-### 3. **Implementar el diseño de la [Tarea 1](https://github.com/Jeremias0901/Calculadora-de-Ganancias/wiki#1-determinar-los-contenidos-de-las-p%C3%A1ginas-y-dise%C3%B1ar-como-figurar%C3%A1)**
-Adaptar el diseño planteado de la [Tarea 1](https://github.com/Jeremias0901/Calculadora-de-Ganancias/wiki#1-determinar-los-contenidos-de-las-p%C3%A1ginas-y-dise%C3%B1ar-como-figurar%C3%A1) a un sistema viable para el desarrollo del sistema informatico
-
-### 4. **Implementar el sistema de cálculo de los diferentes servicios**
-Refiere a hacer funcional e implementar los calculos de la tarea 3) al sistema informatico.
-
 ### Requisitos de aprobación
 Para este trabajo debimos cumplir con las siguientes consignas:
 - [x] Indicar conformación e integrantes del grupo.

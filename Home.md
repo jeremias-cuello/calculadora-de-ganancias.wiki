@@ -23,8 +23,6 @@ El proyecto esta desarrollado por las diferentes tecnologías
 Cada servicio de cálculo tiene su carpeta. Por ejemplo para el cálculo del Aguinaldo, de la liquidación de sueldo, etc.
 Cada página del proyecto (`/Liquidar`, `/Aguinaldo`, etc.) esta estructurado con la siguiente estructura de archivos:
 
-<center>![parte](https://i.imgur.com/mgmwAOI.png)</center>
-
 ## Tareas
 ### 1. **Determinar los contenidos de las páginas y diseñar como figurará.**
 Aquí el desarrollador se encargará de realizar una lista de contenidos para las diferentes páginas que tengrán en común y desarrollar un boceto o ilustración de cómo figurará.
